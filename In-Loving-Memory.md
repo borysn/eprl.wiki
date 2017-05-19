@@ -1,4 +1,4 @@
-## to whom to may concern
+## to whom it may concern
 
 Given the circumstance of the happenings around me, I won't beat around the bush.
 
